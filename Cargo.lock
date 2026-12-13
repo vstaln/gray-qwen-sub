@@ -163,6 +163,19 @@ dependencies = [
 ]
 
 [[package]]
+name = "gray-acp"
+version = "0.2.45"
+source = "git+https://github.com/vstaln/gray.git#462587dfe28333de112079d820fd87cf997a66ac"
+dependencies = [
+ "anyhow",
+ "libc",
+ "serde",
+ "serde_json",
+ "tempfile",
+ "uuid",
+]
+
+[[package]]
 name = "gray-acp-bridge"
 version = "0.1.0"
 dependencies = [
@@ -177,14 +190,14 @@ dependencies = [
 name = "gray-openai-compat"
 version = "0.1.0"
 dependencies = [
- "gray-acp-bridge",
+ "gray-acp",
  "serde_json",
  "ureq",
 ]
 
 [[package]]
 name = "gray-qwen-sub"
-version = "0.1.2"
+version = "0.1.3"
 dependencies = [
  "gray-acp-bridge",
  "gray-openai-compat",
